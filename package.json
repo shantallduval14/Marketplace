@@ -1,0 +1,13 @@
+{
+  "name": "disk-persisted-marketplace",
+  "version": "2.0.0",
+  "description": "Video game marketplace demo with JSON disk persistence (Phase 2)",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^43.3.0"
+  }
+}
